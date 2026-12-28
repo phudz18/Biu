@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Love ❤️</title>
+    <link rel="icon" type="image/png" href="images/heart.png">
+    <link rel="stylesheet" href="css/love.css">
+</head>
+
+<body>
+    <audio loop id="audios" preload="auto">
+        <source src="MP3/1.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Probe element to measure exact visible fixed viewport and safe-area insets -->
+    <div id="viewport-probe" aria-hidden="true"></div>
+
+    <!-- Portrait prompt shown only on mobile portrait before animation starts -->
+    <div id="rotate-overlay" class="rotate-overlay" aria-live="polite">
+        <div class="rotate-card">
+            <div class="phone-icon" aria-hidden="true">
+                <div class="phone-frame">
+                    <span class="phone-heart">❤️</span>
+                </div>
+            </div>
+            <p class="rotate-title">Xoay ngang điện thoại nhé ❤️</p>
+            <p class="rotate-sub">Trang hiển thị đẹp nhất ở chế độ màn hình ngang</p>
+            <button type="button" id="force-landscape-btn" class="rotate-btn">
+                Xem ngay (nếu đang khóa xoay)
+            </button>
+        </div>
+    </div>
+
+    <!-- Main application shell -->
+    <div id="app-shell" class="app-shell" onselectstart="return false;" unselectable="on">
+        <button type="button" id="music-toggle" class="music-toggle" aria-label="Bật/Tắt nhạc" title="Bật/Tắt nhạc">
+            ♪
+        </button>
+
+        <div id="body-left" class="body_left">
+            <img id="biu-gif" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="images/biubiubiu.gif" alt="" draggable="false">
+        </div>
+
+        <div id="love-anchor" class="love-anchor">
+            <div class="body_center love" id="love">
+                <div class="block">
+                    <div class="div1"></div>
+                    <div class="div2"></div>
+                    <div class="div3"></div>
+                    <div class="div4"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="border">
+                <div class="border-top"></div>
+                <div class="border-bottom"></div>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="js/love.js"></script>
+</body>
+</html>
